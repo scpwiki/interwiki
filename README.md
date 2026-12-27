@@ -3,7 +3,7 @@
 This is the Interwiki module made by the [SCP Wiki](https://scpwiki.com),
 the English-speaking branch of SCP, for all branches of the [international
 SCP](https://scp-int.wikidot.com/) and [Wanderers'
-Library](https://wanderers-library.wikidot.com/) communities.
+Library](https://wandererslibrary.com/) communities.
 
 This Interwiki module is [forked](https://github.com/SCP-CN-Tech/Interwiki)
 from [SCP 基金会](https://scp-wiki-cn.wikidot.com/), the Chinese branch of
