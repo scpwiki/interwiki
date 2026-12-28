@@ -72,6 +72,7 @@ function normaliseUrl(url) {
   if (url.indexOf(".wikidot.com") === -1 && url.indexOf("scpfoundation.net") === -1) {
     throw new Error("Crom requires wikidot.com or scpfoundation.net branch URLs (" + url + ")");
   }
+  // crom uses http://
   return url.replace(/^https:/, "http:");
 }
 
